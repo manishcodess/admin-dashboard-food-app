@@ -4,7 +4,7 @@ const { MongoClient } = require('mongodb');//mongoclient is a class
 // import { MongoClient } from 'mongodb'
 
 // Connection URL user password cluster
-const url = 'mongodb+srv://manish:Manish12345@manishcluster.geu9aei.mongodb.net/myDB?retryWrites=true&w=majority';
+const url ;
 const client = new MongoClient(url);//client is a object
 
 // Database Name
